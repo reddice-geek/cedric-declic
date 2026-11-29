@@ -10,3 +10,40 @@
 .nav-inactive:hover {
   background: #f1f5f9;
 }
+
+
+/* --- Finition moderne Déclic Informatique --- */
+:root {
+  color-scheme: light;
+  --declic-violet: #6d28d9;
+  --declic-ink: #0f172a;
+}
+html { scroll-behavior: smooth; }
+body {
+  background-image:
+    radial-gradient(ellipse at 8% 0%, rgba(139, 92, 246, .075), transparent 34rem),
+    radial-gradient(ellipse at 96% 18%, rgba(16, 185, 129, .055), transparent 30rem);
+  background-attachment: fixed;
+}
+header {
+  box-shadow: 0 5px 24px rgba(15, 23, 42, .045);
+}
+a, button, input, select, textarea {
+  -webkit-tap-highlight-color: transparent;
+}
+a, button { transition: color .18s ease, background-color .18s ease, border-color .18s ease, box-shadow .18s ease, transform .18s ease; }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+  outline: 3px solid rgba(124, 58, 237, .28);
+  outline-offset: 3px;
+}
+main section .bg-white.border,
+main > .bg-white.border {
+  box-shadow: 0 8px 26px rgba(15, 23, 42, .035);
+}
+footer { box-shadow: 0 -8px 30px rgba(15, 23, 42, .025); }
+@media (prefers-reduced-motion: no-preference) {
+  main a[class*="rounded-full"]:hover { transform: translateY(-1px); }
+}
+@media (max-width: 640px) {
+  body { background-attachment: scroll; }
+}

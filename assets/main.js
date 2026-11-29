@@ -50,10 +50,10 @@ document.addEventListener('DOMContentLoaded', () => {
       form.reset();
     } catch (error) {
       if (errorBox) {
-        errorBox.textContent = `${error.message || 'Erreur réseau.'} Vous pouvez aussi me joindre au 07 83 20 87 86.`;
+        errorBox.textContent = `${error.message || 'Erreur réseau.'} Vous pouvez aussi me joindre au 07 43 62 18 60.`;
         errorBox.classList.remove('hidden');
       } else {
-        alert(`${error.message || 'Erreur réseau.'} Appelez le 07 83 20 87 86.`);
+        alert(`${error.message || 'Erreur réseau.'} Appelez le 07 43 62 18 60.`);
       }
     } finally {
       btn.textContent = originalText;

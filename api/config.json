@@ -2,7 +2,7 @@
   "site": "Déclic Informatique",
   "base": "Bourges 18000",
   "adresse": "Bourges (18) - Cher",
-  "telephone": "07 83 20 87 86",
+  "telephone": "07 43 62 18 60",
   "telephone_international": "+33743621860",
   "zone": [
     "Bourges",
@@ -30,5 +30,6 @@
     "city": "Bourges",
     "postcode": "18000",
     "department": "Cher (18)"
-  }
+  },
+  "email": "cedric.declicinformatique@gmail.com"
 }

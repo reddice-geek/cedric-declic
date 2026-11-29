@@ -1,5 +1,5 @@
 
-const EMAIL_FALLBACK = "detrez.cedric@gmail.com";
+const EMAIL_FALLBACK = "cedric.declicinformatique@gmail.com";
 
 document.addEventListener("DOMContentLoaded", () => {
     // Menu mobile
@@ -95,11 +95,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
             if (errorDiv) {
                 errorDiv.textContent =
-                    `${message} Tu peux aussi me joindre au 07 83 20 87 86.`;
+                    `${message} Tu peux aussi me joindre au 07 43 62 18 60.`;
                 errorDiv.classList.remove("hidden");
             } else {
                 alert(
-                    `${message}\nTu peux aussi me joindre au 07 83 20 87 86.`
+                    `${message}\nTu peux aussi me joindre au 07 43 62 18 60.`
                 );
             }
 
