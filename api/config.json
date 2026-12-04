@@ -7,18 +7,36 @@
   "zone": [
     "Bourges",
     "Saint-Doulchard",
+    "Asnières",
     "Saint-Germain-du-Puy",
-    "La Chapelle-Saint-Ursin",
-    "Marmagne",
     "Trouy",
-    "Plaimpied-Givaudins"
+    "La Chapelle-Saint-Ursin",
+    "Marmagne (selon adresse)",
+    "Plaimpied-Givaudins (selon adresse)",
+    "Saint-Florent-sur-Cher (selon adresse)"
   ],
-  "zone_rayon_km": 15,
+  "zone_rayon_km": "première couronne incluse ; supplément au-delà d’environ 15–20 km",
   "diagnostic": 20,
+  "diagnostic_conditions": {
+    "paiement": "à l’avance",
+    "couvre": [
+      "déplacement dans la zone incluse",
+      "recherche de panne"
+    ],
+    "deduit_si_prestation_acceptee": true
+  },
   "deplacement": {
     "bourges": 0,
-    "alentours_15km": 5,
-    "au_dela": "sur_devis"
+    "premiere_couronne": 0,
+    "au_dela_15_20km": 10,
+    "confirmation_avant_rendez_vous": true
+  },
+  "offres": {
+    "SERV-1": "Assistance, Box & mise en service — 45 € TTC",
+    "SERV-2": "Gestion des données & optimisation PC — 50 à 65 € TTC",
+    "SERV-3": "Réinstallation système & remise à neuf — 65 € TTC",
+    "EXTRA-1": "Matériel + 10 € TTC",
+    "EXTRA-2": "35 à 45 € TTC seul ; 25 € TTC en complément d’un service principal"
   },
   "paiements": [
     "especes",

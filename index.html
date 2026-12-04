@@ -1,156 +1,183 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Déclic Informatique - Dépannage, maintenance et montage PC sur-mesure à Bourges et alentours. Intervention à domicile.">
-<title>Déclic Informatique - Accueil - Bourges (18)</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
-<script src="https://cdn.tailwindcss.com"></script>
-<link rel="stylesheet" href="assets/css/style.css">
-<style>body{font-family:Inter,sans-serif}.mono{font-family:'JetBrains Mono',monospace}</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#081426">
+  <meta name="description" content="Déclic Informatique à Bourges : dépannage PC, maintenance, Wi-Fi, sauvegarde et montage sur mesure. Intervention à domicile dans le Cher.">
+  <title>Dépannage informatique à domicile | Déclic Informatique — Bourges</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
-<body class="bg-[#f8fafc] text-slate-900">
-
-<header class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-slate-200">
-<div class="max-w-6xl mx-auto px-4 md:px-6 h-[72px] flex items-center justify-between">
-<a href="index.html" class="flex items-center gap-3">
-<img src="assets/images/logo-declic.png" class="h-11 w-auto" alt="Déclic Informatique">
-<div class="leading-none hidden md:block">
-<div class="font-extrabold text-[16px] tracking-tight">Déclic Informatique</div>
-<div class="text-[11px] text-slate-500 font-semibold tracking-widest">MAINTENANCE • RÉPARATION • CONSEIL</div>
+<body data-page="home" data-skin="auto">
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+<div class="utility-bar">
+  <div class="container utility-inner">
+    <div class="utility-left"><span class="signal-dot"></span><span>Intervention à domicile · Bourges &amp; alentours</span></div>
+    <div class="utility-right"><span id="seasonStatus">UNIVERS SAISONNIER · AUTOMATIQUE</span><span>///</span><span>18000 — CHER</span></div>
+  </div>
 </div>
-</a>
-
-<nav class="hidden md:flex items-center gap-1">
-<a href="index.html" class="px-4 py-2 rounded-full font-semibold text-sm bg-slate-900 text-white">Accueil</a>
-<a href="pages/qui-suis-je.html" class="px-4 py-2 rounded-full font-semibold text-sm text-slate-600 hover:bg-slate-100">Qui suis-je</a>
-<a href="pages/tarifs.html" class="px-4 py-2 rounded-full font-semibold text-sm text-slate-600 hover:bg-slate-100">Tarifs</a>
-<a href="pages/contact.html" class="px-4 py-2 rounded-full font-semibold text-sm text-slate-600 hover:bg-slate-100">Contact</a>
-<a href="pages/avis.html" class="px-3 py-2 rounded-full font-semibold text-sm text-slate-600 hover:bg-slate-100">Avis</a>
-</nav>
-
-<div class="flex items-center gap-2">
-<a href="tel:+33743621860" class="hidden md:inline-flex items-center gap-2 bg-white border border-slate-200 px-4 py-2.5 rounded-full font-bold text-sm hover:bg-slate-50">📞 07 43 62 18 60</a>
-<a href="pages/contact.html" class="bg-yellow-400 text-slate-900 px-5 py-2.5 rounded-full font-bold text-sm hover:bg-yellow-500 transition-colors">Devis 20€</a>
-<button id="burger" class="md:hidden p-2" aria-label="Ouvrir le menu"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
-</div>
-</div>
-
-<div id="mobile" class="hidden md:hidden border-t bg-white px-4 py-3 space-y-1">
-<a href="index.html" class="block px-3 py-2 rounded bg-slate-100">Accueil</a>
-<a href="pages/qui-suis-je.html" class="block px-3 py-2 rounded">Qui suis-je</a>
-<a href="pages/tarifs.html" class="block px-3 py-2 rounded">Tarifs</a>
-<a href="pages/contact.html" class="block px-3 py-2 rounded">Contact</a>
-<a href="pages/avis.html" class="block px-3 py-2 rounded">Avis clients</a>
-<a href="tel:+33743621860" class="block px-3 py-2 rounded font-bold">📞 07 43 62 18 60</a>
-</div>
+<header class="site-header">
+  <div class="container nav-shell">
+    <nav class="nav-group nav-group--left" aria-label="Navigation principale"><a class="nav-link" href="index.html" aria-current="page">Accueil</a><a class="nav-link" href="index.html#services">Prestations</a><a class="nav-link" href="pages/tarifs.html">Tarifs</a></nav>
+    <button class="mobile-toggle" id="burger" type="button" aria-label="Ouvrir le menu" aria-controls="mobile" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <a class="brand-mark" href="index.html" aria-label="Déclic Informatique — accueil"><img src="assets/images/logo-declic.png" alt="Déclic Informatique"></a>
+    <nav class="nav-group nav-group--right" aria-label="Informations"><a class="nav-link" href="pages/qui-suis-je.html">À propos</a><a class="nav-link" href="pages/avis.html">Avis</a><span class="nav-phone">07 43 62 18 60</span><a class="nav-cta" href="pages/contact.html">Parler de mon besoin <span class="arrow">↗</span></a></nav>
+    <a class="nav-mobile-action" href="pages/contact.html">Contact ↗</a>
+  </div>
+  <nav class="mobile-menu" id="mobile" aria-label="Navigation mobile">
+    <a href="index.html" aria-current="page">Accueil <span>↗</span></a>
+    <a href="index.html#services">Prestations <span>↗</span></a>
+    <a href="pages/tarifs.html">Tarifs <span>↗</span></a>
+    <a href="pages/qui-suis-je.html">À propos <span>↗</span></a>
+    <a href="pages/avis.html">Avis clients <span>↗</span></a>
+    <a href="pages/contact.html">Contacter Déclic <span>↗</span></a>
+    <a href="tel:+33743621860">07 43 62 18 60 <span>☎</span></a>
+  </nav>
 </header>
-
-<main class="max-w-6xl mx-auto px-4 md:px-6">
-
-<div class="pt-10 md:pt-16 pb-10 grid md:grid-cols-[1.15fr_0.85fr] gap-8 items-start">
-<div>
-
-<div class="inline-flex items-center gap-2 bg-violet-50 text-violet-700 px-3 py-1 rounded-full text-xs font-bold mono">● Bourges (18000) - Déplacement à domicile</div>
-
-<h1 class="mt-4 text-4xl md:text-5xl font-extrabold leading-[0.95] tracking-tight">
-Dépannage informatique<br>
-<span class="text-transparent bg-clip-text bg-gradient-to-r from-violet-600 via-blue-600 to-emerald-500">à domicile.</span> Sans blabla.
-</h1>
-
-<p class="mt-4 text-slate-600 text-[17px] leading-relaxed">
-Autodidacte passionné depuis Windows 95. Je dépanne, monte, optimise et conseille selon votre <b>vrai</b> besoin. Basé à <b>Bourges</b> désormais.
-</p>
-
-<div class="mt-6 flex flex-wrap gap-3">
-<a href="pages/contact.html" class="bg-yellow-400 text-slate-900 hover:bg-yellow-500 transition-colors px-6 py-3 rounded-full font-bold inline-block">Diagnostic à 20€</a>
-<a href="pages/tarifs.html" class="bg-white border border-slate-200 hover:bg-slate-50 transition-colors px-6 py-3 rounded-full font-bold inline-block">Grille tarifaire</a>
-<a href="tel:+33743621860" class="bg-slate-900 text-white hover:bg-black transition-colors px-6 py-3 rounded-full font-bold inline-block md:hidden">Appeler</a>
-</div>
-
-<div class="mt-8 grid grid-cols-2 md:grid-cols-4 gap-3">
-<div class="bg-white border rounded-2xl p-3"><div class="text-xs text-slate-500 mono">DIAGNOSTIC</div><div class="font-bold">20€ déduit</div></div>
-<div class="bg-white border rounded-2xl p-3"><div class="text-xs text-slate-500 mono">DÉPLACEMENT</div><div class="font-bold">Bourges 0€</div></div>
-<div class="bg-white border rounded-2xl p-3"><div class="text-xs text-slate-500 mono">ALENTOURS</div><div class="font-bold">5€</div></div>
-<div class="bg-white border rounded-2xl p-3"><div class="text-xs text-slate-500 mono">GARANTIE</div><div class="font-bold text-emerald-600">À VIE montages</div></div>
-</div>
-
-</div>
-
-<div class="bg-slate-900 rounded-[24px] p-6 text-white shadow-xl shadow-blue-900/10">
-<div class="mono text-xs text-emerald-400 mb-4">> declic --status --zone=bourges --tel=0743621860</div>
-
-<div class="space-y-3 text-sm mono">
-<div class="flex justify-between"><span class="text-slate-400">OS</span><span>Win 95 → 11</span></div>
-<div class="flex justify-between"><span class="text-slate-400">Tour / Portable</span><span>OK</span></div>
-<div class="flex justify-between"><span class="text-slate-400">Zone</span><span>Bourges + 15km</span></div>
-<div class="flex justify-between"><span class="text-slate-400">Paiement</span><span>Espèces • PayPal</span></div>
-<div class="flex justify-between"><span class="text-slate-400">Tél</span><a href="tel:+33743621860" class="text-yellow-300">07 43 62 18 60</a></div>
-
-<div class="mt-6 bg-white/10 rounded-xl p-4 border border-white/10">
-<div class="font-bold text-yellow-400">⚡ Engagement</div>
-<div class="text-slate-300 text-[13px] mt-1">Pas de tour gaming si vous voulez juste des mails et de la visio. Gamer ? Je demande les jeux, le stream, la durée.</div>
-</div>
-</div>
-</div>
-</div>
-
-<div class="pb-12">
-<h2 class="font-extrabold text-2xl text-slate-900">Services</h2>
-
-<div class="mt-4 grid md:grid-cols-3 gap-4">
-<div class="bg-white border rounded-2xl p-5 hover:border-violet-300 transition-colors"><div class="font-bold">Dépannage PC Windows/Linux</div><div class="text-sm text-slate-600 mt-1">Lenteur, virus, écran bleu.</div></div>
-<div class="bg-white border rounded-2xl p-5 hover:border-blue-300 transition-colors"><div class="font-bold">Box / Wi-Fi / Imprimante</div><div class="text-sm text-slate-600 mt-1">Installation, connexion, test.</div></div>
-<div class="bg-white border rounded-2xl p-5 hover:border-emerald-300 transition-colors"><div class="font-bold">Maintenance & Optimisation</div><div class="text-sm text-slate-600 mt-1">Nettoyage, MAJ, disque, températures.</div></div>
-<div class="bg-white border rounded-2xl p-5"><div class="font-bold">Sauvegarde & Transfert</div><div class="text-sm text-slate-600 mt-1">Selon volume.</div></div>
-<div class="bg-gradient-to-br from-violet-50 to-blue-50 border rounded-2xl p-5 border-violet-200"><div class="font-bold text-violet-800">Montage sur-mesure + Garantie à vie</div><div class="text-sm text-slate-700 mt-1">On commande ensemble, je monte, j'optimise.</div></div>
-<div class="bg-white border rounded-2xl p-5"><div class="font-bold">Conseil achat honnête</div><div class="text-sm text-slate-600 mt-1">20€ déduits si installation ensuite.</div></div>
-</div>
-</div>
-
-</main>
-
-<footer class="border-t bg-white mt-12">
-<div class="max-w-6xl mx-auto px-4 md:px-6 py-8 grid md:grid-cols-[1.5fr_1fr_1.5fr] gap-6 text-sm">
-
-<div>
-<img src="assets/images/logo-declic.png" class="h-10 mb-3" alt="Logo">
-<div class="font-bold">Déclic Informatique</div>
-<div class="text-xs text-slate-500">Maintenance • Réparation • Conseil</div>
-<div class="mt-3 text-slate-600">Basé à <b>Bourges (18000)</b> - Cher.<br>Autodidacte depuis Windows 95. Montage PC garanti à vie.</div>
-</div>
-
-<div>
-<div class="font-bold">Zone & mode</div>
-<div class="mt-2 text-slate-600 text-xs leading-relaxed">Bourges, Saint-Doulchard, Saint-Germain-du-Puy, La Chapelle-Saint-Ursin, Marmagne, Trouy, Plaimpied-Givaudins.<br><br>Déplacement uniquement à domicile.<br>Bourges 0€ - Alentours 5€</div>
-</div>
-
-<div>
-<div class="font-bold">Contact</div>
-<div class="mt-2 text-slate-600 text-xs mb-3">
-<a href="tel:+33743621860" class="font-bold text-slate-900 hover:text-violet-600">📞 07 43 62 18 60</a><br>
-💳 Espèces • PayPal<br>🕘 Lun-Sam 9h-19h
-</div>
-<div>
-<img src="assets/images/qr-whatsapp.png" class="w-20 rounded-xl border" alt="WhatsApp">
-<div class="text-[10px] text-slate-400 mt-1">WhatsApp</div>
-</div>
-</div>
-
-</div>
-<div class="border-t text-center py-4 text-xs text-slate-400 mono">© 2026 Déclic Informatique - Bourges</div>
-
-    <div class="border-t border-slate-100 bg-slate-50/80">
-      <div class="max-w-6xl mx-auto px-4 md:px-6 py-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 text-sm">
-        <span class="text-slate-500">Une question ? Contactez Déclic Informatique par e-mail.</span>
-        <a href="mailto:cedric.declicinformatique@gmail.com" class="inline-flex items-center gap-2 font-bold text-violet-700 hover:text-violet-900 transition-colors">
-          ✉ cedric.declicinformatique@gmail.com
-        </a>
+<main id="contenu">
+  <section class="home-hero">
+    <div class="container">
+      <div class="hero-panel">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="hero-kicker"><span class="signal-dot"></span> Technicien indépendant · Bourges (18)</div>
+            <h1>Votre informatique.<br><span>En confiance.</span></h1>
+            <p>Un ordinateur qui rame, une connexion capricieuse ou un projet PC à construire ? Je viens chez vous : pas besoin de débrancher votre installation ni de transporter votre tour. Des explications simples, des tarifs annoncés et une solution adaptée à votre usage.</p>
+            <div class="hero-actions">
+              <a class="button button--primary" href="pages/contact.html">Parler de mon problème <span class="arrow">↗</span></a>
+              <a class="button button--light" href="pages/tarifs.html">Voir les tarifs <span class="arrow">→</span></a>
+            </div>
+            <div class="hero-facts">
+              <div class="hero-fact"><strong>20 €</strong><span>Diagnostic déduit*</span></div>
+              <div class="hero-fact"><strong>Inclus</strong><span>Bourges &amp; 1re couronne</span></div>
+              <div class="hero-fact"><strong>À vie</strong><span>Garantie montages PC</span></div>
+            </div>
+          </div>
+          <div class="hero-visual" aria-label="Interface visuelle de diagnostic informatique">
+            <div class="orbit"><span class="orbit-node"></span><span class="orbit-node orbit-node--two"></span></div>
+            <div class="hero-tag hero-tag--one">SYSTEM <b>ONLINE</b></div>
+            <div class="terminal-card">
+              <div class="terminal-top"><span>DECLIC_DIAGNOSTIC / 2026</span><span class="terminal-lights"><i></i><i></i><i></i></span></div>
+              <div class="terminal-title">Votre PC, sous contrôle.</div>
+              <div class="terminal-sub">CHECKLIST · ASSISTANCE INFORMATIQUE</div>
+              <div class="terminal-readout">
+                <div class="readout-row"><span>WINDOWS / LINUX</span><strong>SUPPORT</strong></div>
+                <div class="readout-row"><span>WIFI / BOX / IMPRIMANTE</span><strong class="ok">READY</strong></div>
+                <div class="readout-row"><span>ASSEMBLAGE PC</span><strong>ON DEMAND</strong></div>
+                <div class="readout-row"><span>ZONE</span><strong>BOURGES + 1RE COURONNE</strong></div>
+              </div>
+              <div class="terminal-progress"><span></span></div>
+              <div class="terminal-foot"><span>ANALYSE &amp; CONSEIL</span><span>100% HUMAIN</span></div>
+            </div>
+            <div class="hero-tag hero-tag--two">DIAGNOSTIC <b>20 €</b></div>
+          </div>
+        </div>
+      </div>
+      <div class="trust-row reveal">
+        <div class="trust-item"><span class="card-icon">⌂</span><div><strong>À domicile</strong><span>Je viens chez vous</span></div></div>
+        <div class="trust-item"><span class="card-icon">◎</span><div><strong>Prix annoncés</strong><span>Pas de surprise</span></div></div>
+        <div class="trust-item"><span class="card-icon">⌘</span><div><strong>Conseil honnête</strong><span>Selon votre usage</span></div></div>
+        <div class="trust-item"><span class="card-icon">↗</span><div><strong>Sur mesure</strong><span>PC et assistance</span></div></div>
       </div>
     </div>
-</footer>
+  </section>
 
-<script src="assets/js/main.js"></script>
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-head reveal">
+        <div><span class="eyebrow">Ce que je peux faire</span><h2>Un souci technique ?<br><span class="gradient-text">On trouve la solution.</span></h2></div>
+        <p>Trois services essentiels, deux extras à la carte et un accompagnement à domicile. Chaque prestation est annoncée clairement avant toute intervention.</p>
+      </div>
+      <div class="service-grid">
+        <article class="card card--lift service-card reveal"><span class="service-index">SERV-1 · SERVICE</span><span class="service-label">Assistance</span><div class="card-icon">⌁</div><h3>Assistance, Box &amp; mise en service</h3><p>Branchement de box, configuration Wi-Fi et imprimante, mises à jour Windows/Linux et test de fonctionnement.</p><div class="service-price">45 € <small>25 € après diagnostic</small></div></article>
+        <article class="card card--lift service-card reveal"><span class="service-index">SERV-2 · SERVICE</span><span class="service-label">Données</span><div class="card-icon">▤</div><h3>Gestion des données &amp; optimisation PC</h3><p>Transfert, libération d'espace, formatage de support externe et récupération logicielle selon l'état du support.</p><div class="service-price">50–65 € <small>30–45 € après diagnostic</small></div></article>
+        <article class="card card--lift service-card reveal"><span class="service-index">SERV-3 · SERVICE</span><span class="service-label">Système</span><div class="card-icon">↻</div><h3>Réinstallation &amp; remise à neuf</h3><p>Réinstallation propre de Windows ou Linux (hors Mac), pilotes, mises à jour, logiciels essentiels et tests de stabilité.</p><div class="service-price">65 € <small>45 € après diagnostic</small></div></article>
+        <article class="card card--lift service-card reveal service-card--extra"><span class="service-index">EXTRA-1 · OPTION</span><span class="service-label">Accessoires</span><div class="card-icon">▣</div><h3>Vente &amp; installation d'accessoires</h3><p>Boîtier de disque, clé USB ou câbles. Montage du disque du client dans le boîtier et formatage prêt à l'emploi.</p><div class="service-price">Matériel + 10 € <small>ex. : 25–30 € boîtier posé</small></div></article>
+        <article class="card card--lift service-card reveal service-card--extra"><span class="service-index">EXTRA-2 · OPTION</span><span class="service-label">Mobile &amp; console</span><div class="card-icon">▤</div><h3>Smartphone &amp; console de jeu</h3><p>Libération d'espace, transfert de photos/fichiers, configuration Wi-Fi, mises à jour et transfert de données.</p><div class="service-price">35–45 € <small>25 € en complément d'un service</small></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section--compact">
+    <div class="container">
+      <div class="feature-band reveal">
+        <div>
+          <span class="eyebrow">Projet personnalisé</span>
+          <h2>Un PC pensé pour<br>votre façon de jouer.</h2>
+          <p>Gaming, streaming, création ou bureautique : on choisit les composants ensemble. Pas de configuration surdimensionnée, pas de dépense inutile. Montage et optimisation réalisés avec soin.</p>
+          <ul class="feature-checks"><li>Conseil sur les composants</li><li>Montage sur mesure</li><li>Installation &amp; tests</li><li>Garantie à vie sur le montage</li></ul>
+          <div class="hero-actions"><a class="button button--primary" href="pages/contact.html">Parler de mon projet <span class="arrow">↗</span></a></div>
+        </div>
+        <div class="build-visual"><div class="build-chip"></div><small>BUILD / OPTIMIZE / ENJOY</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal"><div><span class="eyebrow">Une méthode simple</span><h2>Du premier échange<br>au PC prêt à l'emploi.</h2></div><p>Vous savez ce qui est prévu, pourquoi on le fait et combien cela coûte avant de valider l'intervention.</p></div>
+      <div class="steps-grid">
+        <article class="card step-card reveal"><span class="step-number">01</span><h3>On échange</h3><p>Vous m'expliquez le problème, le matériel et vos attentes.</p></article>
+        <article class="card step-card reveal"><span class="step-number">02</span><h3>Je diagnostique</h3><p>J'analyse la situation et je vous présente une solution claire.</p></article>
+        <article class="card step-card reveal"><span class="step-number">03</span><h3>Vous validez</h3><p>Pas d'intervention supplémentaire sans votre accord.</p></article>
+        <article class="card step-card reveal"><span class="step-number">04</span><h3>On finalise</h3><p>Je réalise les opérations prévues et vous explique le résultat.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section--compact">
+    <div class="container">
+      <div class="zone-panel reveal">
+        <div><span class="eyebrow">Zone d'intervention</span><h2>Chez vous.<br>Sans débrancher.</h2><p>Déplacement inclus à Bourges et dans la première couronne. Au-delà d'environ 15–20 km, un supplément de 10 € est annoncé et validé avant le rendez-vous.</p></div>
+        <div class="zone-chips"><span>Bourges</span><span>Saint-Doulchard</span><span>Asnières</span><span>Saint-Germain-du-Puy</span><span>Trouy</span><span>La Chapelle-Saint-Ursin</span><span>Marmagne · selon adresse</span><span>Plaimpied · selon adresse</span><span>Saint-Florent · selon adresse</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="cta-panel reveal"><div><h2>On fait le point sur votre besoin ?</h2><p>Un premier contact, des explications et un tarif transparent avant de vous engager.</p></div><a class="button" href="pages/contact.html">Contacter Déclic <span class="arrow">↗</span></a></div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-main">
+    <div class="footer-brand">
+      <img src="assets/images/logo-declic.png" alt="Logo Déclic Informatique">
+      <strong>Déclic Informatique</strong>
+      <p>Un dépannage clair, un conseil honnête et une solution adaptée à votre usage. Basé à Bourges, dans le Cher.</p>
+    </div>
+    <div class="footer-column">
+      <h3>Explorer</h3>
+      <a href="index.html">Accueil</a>
+      <a href="index.html#services">Prestations</a>
+      <a href="pages/tarifs.html">Tarifs</a>
+      <a href="pages/avis.html">Avis clients</a>
+      <a href="pages/qui-suis-je.html">Qui suis-je ?</a>
+    </div>
+    <div class="footer-column">
+      <h3>Intervention</h3>
+      <p>Bourges · Saint-Doulchard · Asnières · Saint-Germain-du-Puy · Trouy · La Chapelle-Saint-Ursin. Marmagne, Plaimpied-Givaudins et Saint-Florent-sur-Cher : selon l’adresse.</p>
+      <p>À domicile uniquement<br>Déplacement inclus à Bourges et en première couronne ; +10 € au-delà d’environ 15–20 km.</p>
+    </div>
+    <div class="footer-column">
+      <h3>Contact direct</h3>
+      <a class="footer-contact" href="tel:+33743621860">07 43 62 18 60</a>
+      <a href="mailto:cedric.declicinformatique@gmail.com">cedric.declicinformatique@gmail.com</a>
+      <p>Lun. — sam. · 9h — 19h<br>Espèces · PayPal</p>
+      <a href="https://wa.me/33743621860" target="_blank" rel="noopener noreferrer"><img class="footer-qr" src="assets/images/qr-whatsapp.png" alt="QR code WhatsApp"></a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© <span id="currentYear">2026</span> DÉCLIC INFORMATIQUE · BOURGES (18)</span>
+    <div class="footer-controls"><label for="skinPicker">Univers visuel</label><select id="skinPicker" aria-label="Choisir l'univers visuel"><option value="auto">Automatique / saison</option><option value="neon">Neon cyan</option><option value="violet">Violet spectral</option><option value="circuit">Circuit vert</option></select></div>
+  </div>
+</footer>
+<div class="cursor-core" aria-hidden="true"></div><div class="cursor-aura" aria-hidden="true"></div>
+<script src="assets/js/main.js" defer></script>
 </body>
 </html>

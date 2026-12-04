@@ -109,7 +109,7 @@ export default async function handler(req, res) {
             email: email.trim(),
             sujet: typeof sujet === "string" && sujet.trim()
                 ? sujet.trim()
-                : "Diagnostic 20€",
+                : "Diagnostic à domicile — 20 €",
             message: message.trim()
         };
 

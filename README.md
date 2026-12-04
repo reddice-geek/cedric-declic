@@ -1,43 +1,22 @@
-# Déclic Informatique — version corrigée pour Vercel
+# Déclic Informatique — site vitrine 2026
 
-## Contact
-Le formulaire envoie une requête `POST /api/contact`. La fonction Vercel `api/contact.js`
-enregistre les demandes dans `data/demande.json` via l'API GitHub.
+Site statique compatible Vercel, avec fonctions serverless existantes pour le formulaire de contact et les avis clients.
 
-**Important :** Vercel ne permet pas de conserver durablement des écritures dans les fichiers
-du site déployé. La fonction utilise donc l'API GitHub pour mettre à jour le fichier dans le dépôt.
+## Architecture
+- `index.html` : accueil et présentation des prestations
+- `pages/qui-suis-je.html` : présentation de Cédric et méthode de travail
+- `pages/tarifs.html` : grille tarifaire et frais de déplacement
+- `pages/contact.html` : formulaire relié à `/api/contact`
+- `pages/avis.html` : avis clients reliés à `/api/avis`
+- `assets/css/style.css` : design system global, responsive et thèmes
+- `assets/js/main.js` : navigation, saison automatique, curseur, palette et formulaire
+- `assets/js/avis.js` : affichage et publication des avis
 
-## Configuration obligatoire dans Vercel
-Dans le projet Vercel : **Settings → Environment Variables**, ajouter :
-- `GITHUB_TOKEN` : un jeton GitHub finement limité au dépôt, avec permission **Contents: Read and write**.
-- `GITHUB_OWNER` : le nom du compte ou de l'organisation GitHub propriétaire du dépôt.
-- `GITHUB_REPO` : le nom du dépôt.
-- `GITHUB_BRANCH` : branche qui reçoit les demandes (facultatif, défaut `main`).
+## Thèmes automatiques
+Le thème est calculé dans le fuseau `Europe/Paris` et se met à jour à chaque chargement de page : printemps, été, automne, hiver, vacances d'été (25 juin au 31 août), rentrée (1er au 15 septembre), Noël (1er au 26 décembre) et nouvel an (27 décembre au 5 janvier). Le sélecteur de pied de page permet de choisir une palette alternative ; `Automatique / saison` réactive les couleurs de la période.
 
-Redéployer le site après l'ajout des variables. Le jeton doit rester uniquement dans Vercel,
-jamais dans le JavaScript du navigateur ni dans un fichier commité.
+## Déploiement
+Déployer la racine du dépôt sur Vercel. Les variables GitHub déjà utilisées par les fonctions API doivent rester configurées. Aucun package supplémentaire n'est requis.
 
-**Confidentialité :** si le dépôt GitHub est public, les noms, emails, téléphones et messages
-enregistrés dans `data/demande.json` seront publics. Utiliser impérativement un dépôt privé
-ou un stockage privé avant de recevoir de vraies demandes. Le fichier est ajouté au dépôt par
-un commit GitHub à chaque demande.
-
-Le formulaire vérifie les champs obligatoires nom, email et message. Les erreurs serveur sont
-affichées au visiteur au lieu de lui annoncer un succès fictif.
-
-
-## Avis clients
-La page `pages/avis.html` permet aux clients de publier un avis (prénom ou pseudo, note,
-prestation facultative et commentaire). Les avis sont publiés automatiquement après validation
-du formulaire et enregistrés séparément dans `Data/avis.json` via la fonction `api/avis.js`.
-La page récupère la liste depuis `GET /api/avis` et affiche les avis les plus récents en premier.
-
-La publication ne demande ni adresse e-mail ni numéro de téléphone. Un champ honeypot simple
-limite les envois automatisés ; comme les avis sont publiés sans modération, il est conseillé de
-vérifier régulièrement `Data/avis.json` et de retirer les avis abusifs si nécessaire.
-
-La fonction accepte les variables Vercel déjà prévues : `GITHUB_TOKEN`, `GITHUB_OWNER` et
-`GITHUB_REPO` (nom du dépôt seul avec `GITHUB_OWNER`, ou format `owner/repo`). Le jeton doit
-avoir la permission **Contents: Read and write**. Le dépôt GitHub doit rester privé pour que
-les avis ne soient pas directement exposés dans le dépôt : seule la liste publique filtrée par
-l'API est envoyée à la page.
+## Tarifs
+Diagnostic à domicile : 20 € réglés à l'avance, intégralement déduits si une prestation est acceptée. Trois services principaux (45 €, 50–65 €, 65 €) et deux extras. Déplacement inclus à Bourges et première couronne ; +10 € au-delà d'environ 15–20 km après confirmation.
